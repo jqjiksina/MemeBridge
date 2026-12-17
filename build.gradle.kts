@@ -1,17 +1,41 @@
-pluginManagement {
-    repositories {
-        google()
-        mavenCentral()
-        gradlePluginPortal()
-    }
+plugins {
+        id("com.android.application")
+            id("org.jetbrains.kotlin.android")
 }
 
-dependencyResolutionManagement {
-    repositories {
-        google()
-        mavenCentral()
-    }
+android {
+        namespace = "com.example.memebridge"
+            compileSdk = 34
+
+                defaultConfig {
+                            applicationId = "com.example.memebridge"
+                                    minSdk = 26
+                                            targetSdk = 34
+                                                    versionCode = 1
+                                                            versionName = "1.0"
+                }
+
+                    buildTypes {
+                                release {
+                                                isMinifyEnabled = false
+                                }
+                    }
+
+                        compileOptions {
+                                    sourceCompatibility = JavaVersion.VERSION_17
+                                            targetCompatibility = JavaVersion.VERSION_17
+                        }
+
+                            kotlinOptions {
+                                        jvmTarget = "17"
+                            }
 }
 
-rootProject.name = "MemeBridge"
-include(":app")
+dependencies {
+        implementation("dev.rikka.shizuku:api:13.1.5")
+            implementation("dev.rikka.shizuku:provider:13.1.5")
+                implementation("androidx.core:core:1.13.1")
+}
+                                }
+                }
+}

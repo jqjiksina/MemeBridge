@@ -9,5 +9,3 @@ class App : Application() {
                             ShizukuProvider.enableMultiProcessSupport(false)
         }
 }
-        }
-}
